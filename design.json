@@ -1,0 +1,169 @@
+{
+  "body": {
+    "rows": [
+      {
+        "cells": [
+          {
+            "contents": [
+              {
+                "type": "text",
+                "text": "Laravel Mail"
+              }
+            ]
+          },
+          {
+            "style": {
+              "padding-top": "10px"
+            },
+            "contents": []
+          },
+          {
+            "style": {
+              "padding-left": "65px",
+              "padding-right": "65px",
+              "line-height": "140%"
+            },
+            "type": "text",
+            "text": "Ready to Take the Next Step?"
+          },
+          {
+            "style": {
+              "padding-top": "10px",
+              "padding-bottom": "30px"
+            },
+            "contents": []
+          },
+          {
+            "cells": [
+              {
+                "type": "image",
+                "width": 240,
+                "height": 60,
+                "src": "https://example.com/logo.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "style": {
+              "padding-top": "10px"
+            },
+            "contents": []
+          },
+          {
+            "style": {
+              "padding-left": "35px",
+              "padding-right": "35px",
+              "line-height": "140%"
+            },
+            "type": "text",
+            "text": "READY TO TAKE THE"
+          },
+          {
+            "style": {
+              "padding-top": "10px"
+            },
+            "contents": []
+          },
+          {
+            "style": {
+              "padding-left": "35px",
+              "padding-right": "35px",
+              "line-height": "140%",
+              "font-size": "61px",
+              "color": "#007aff"
+            },
+            "type": "text",
+            "text": "Next Step?"
+          },
+          {
+            "style": {
+              "padding-top": "20px"
+            },
+            "contents": []
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "style": {
+              "padding-left": "35px"
+            },
+            "type": "text",
+            "text": "Take a look at our"
+          }
+        ],
+        "style": {
+          "width": "100%"
+        }
+      },
+      {
+        "cells": [
+          {
+            "style": {
+              "padding-left": "35px"
+            },
+            "contents": []
+          },
+          {
+            "style": {
+              "padding-left": "35px",
+              "line-height": "140%"
+            },
+            "type": "text",
+            "text": "amazing features"
+          }
+        ],
+        "style": {
+          "width": "100%"
+        }
+      },
+      {
+        "cells": [
+          {
+            "style": {
+              "padding-left": "35px"
+            },
+            "contents": []
+          },
+          {
+            "style": {
+              "padding-left": "35px",
+              "line-height": "140%"
+            },
+            "type": "text",
+            "text": "and learn more about"
+          }
+        ],
+        "style": {
+          "width": "100%"
+        }
+      },
+      {
+        "cells": [
+          {
+            "style": {
+              "padding-left": "35px"
+            },
+            "contents": []
+          },
+          {
+            "style": {
+              "padding-left": "35px",
+              "line-height": "140%"
+            },
+            "type": "text",
+            "text": "what we can do for you"
+          }
+        ],
+        "style": {
+          "width": "100%"
+        }
+      }
+    ]
+  }
+}
